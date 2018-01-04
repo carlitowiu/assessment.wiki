@@ -7,3 +7,6 @@ Chrome でしか動作しません。
 
 ### 診断結果
 [こちら](Results)
+
+### URL
+[あなたのいいところ診断はこちら](https://carlitowiu.github.io/assessment/assessment.html)
